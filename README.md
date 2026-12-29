@@ -5,7 +5,6 @@ Uber One to students increases paid subscriptions at day 60, and whether the
 offer pays for itself.
 
 **GB 740 Final Project, Team 4**
-Ndinda Kasyoka, Sasha Patil, Yulin Zhu, Lihao Zu
 
 ## Question
 Does offering students a free trial increase paid subscriptions, and is the
